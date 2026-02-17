@@ -1,0 +1,15 @@
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\ProgramBlockerClient.Properties.Resources.resources
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\WindowsFormsApp21.csproj.GenerateResource.cache
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\WindowsFormsApp21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\WindowsFormsApp21.csproj.CoreCompileInputs.cache
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\bin\Debug\net6.0-windows\ProgramBlockerClient.exe
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\bin\Debug\net6.0-windows\ProgramBlockerClient.dll.config
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\bin\Debug\net6.0-windows\ProgramBlockerClient.deps.json
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\bin\Debug\net6.0-windows\ProgramBlockerClient.runtimeconfig.json
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\bin\Debug\net6.0-windows\ProgramBlockerClient.dll
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\bin\Debug\net6.0-windows\ProgramBlockerClient.pdb
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\ProgramBlockerClient.dll
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\refint\ProgramBlockerClient.dll
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\ProgramBlockerClient.pdb
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\WindowsFormsApp21.genruntimeconfig.cache
+C:\Users\Данил\source\repos\WindowsFormsApp21\WindowsFormsApp21\obj\Debug\net6.0-windows\ref\ProgramBlockerClient.dll

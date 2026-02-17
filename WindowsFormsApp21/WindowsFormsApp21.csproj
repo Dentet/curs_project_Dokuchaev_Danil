@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ProgramBlockerClient</AssemblyName>
+    <RootNamespace>ProgramBlockerClient</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    
+    <!-- Отключаем автоматическое создание AssemblyInfo.cs -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    
+    <!-- Опционально: можно задать атрибуты здесь -->
+    <Version>1.0.0</Version>
+    <Company>MyCompany</Company>
+    <Product>Program Blocker Client</Product>
+  </PropertyGroup>
+
+  <!-- Подключаем манифест -->
+  <ItemGroup>
+    <None Include="app.manifest" />
+  </ItemGroup>
+</Project>
